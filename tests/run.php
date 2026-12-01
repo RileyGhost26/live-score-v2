@@ -1,7 +1,7 @@
 <?php
 // Tests unitaires sans outil externe : php tests/run.php
 // Code de sortie 0 = tout est vert, 1 = au moins un test echoue (c'est ce que lit la CI).
-require_once __DIR__ . '/../src/Classement.php';
+require_once __DIR__ . '/../src/classement.php';
 require_once __DIR__ . '/../src/Stockage.php';
 
 $echecs = 0;
